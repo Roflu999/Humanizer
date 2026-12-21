@@ -1,0 +1,20 @@
+{
+  "profiles": [
+    {
+      "id": "en-research",
+      "scope": "English research reports",
+      "basis": "Fictional demonstration of a writer who compares measured outcomes.",
+      "habits": ["Name the measurement and conditions before drawing a conclusion.", "Keep a short sentence for a limitation that changes the interpretation."],
+      "avoid": ["Implying that a single trial establishes a cause."],
+      "example": "The shaded bed retained more water after three days. It also had deeper soil."
+    },
+    {
+      "id": "en-casual",
+      "scope": "Casual English messages",
+      "basis": "Fictional demonstration of short conversational invitations.",
+      "habits": ["Open with the proposed activity. Leave the time as a short follow-up question."],
+      "avoid": ["Explaining plans the other person already knows."],
+      "example": "Fancy a walk by the lake? Around six?"
+    }
+  ]
+}

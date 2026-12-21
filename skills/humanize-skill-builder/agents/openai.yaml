@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize Skill Builder"
+  short_description: "Build a personal editing skill from your writing"
+  default_prompt: "Use $humanize-skill-builder to create a private editing skill from my writing samples."
